@@ -393,6 +393,7 @@ CONFIGURE_FLAGS="
     --with-openssl=${TOOLS_PATH}/deps
     --with-system-expat
     --with-system-libmpdec
+    --with-dtrace
     --without-ensurepip
     ${EXTRA_CONFIGURE_FLAGS}"
 
